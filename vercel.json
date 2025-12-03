@@ -3,7 +3,7 @@
     {
       "source": "/(.*)",
       "destination": "https://veos.com.au/pages/referral-letter-writing?auth=qr_vip",
-      "permanent": true
+      "permanent": false
     }
   ]
 }
